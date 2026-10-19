@@ -1,0 +1,60 @@
+
+{
+  "handoverMinutes": 2,
+  "orders": [
+    {
+      "id": "A",
+      "priority": "normal",
+      "points": 1,
+      "deadlineMinute": 20
+    },
+    {
+      "id": "B",
+      "priority": "vip",
+      "points": 3,
+      "deadlineMinute": 12
+    },
+    {
+      "id": "C",
+      "priority": "normal",
+      "points": 1,
+      "deadlineMinute": 25
+    }
+  ],
+  "newOrders": [
+    {
+      "id": "D",
+      "priority": "vip",
+      "points": 3,
+      "deadlineMinute": 40
+    }
+  ],
+  "travelMinutes": {
+    "HUB": {
+      "A": 10,
+      "B": 5,
+      "C": 15,
+      "D": 12
+    },
+    "A": {
+      "B": 8,
+      "C": 6,
+      "D": 9
+    },
+    "B": {
+      "A": 8,
+      "C": 12,
+      "D": 7
+    },
+    "C": {
+      "A": 6,
+      "B": 12,
+      "D": 5
+    },
+    "D": {
+      "A": 9,
+      "B": 7,
+      "C": 5
+    }
+  }
+}
